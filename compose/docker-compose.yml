@@ -1,0 +1,24 @@
+services:
+
+  finetuning-api:
+    build:
+      context: ..
+      dockerfile: compose/Dockerfile
+    container_name: llm-finetuning-api
+    ports:
+      - "5100:8080"
+    volumes:
+      - finetuning_data:/data
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      - Database__Path=/data/finetuning.db
+      - Training__DataDir=/data
+      - Training__ScriptPath=/app/finetune/train.py
+      - Training__MockMode=true
+      - Ollama__Url=http://host.docker.internal:11434
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
+
+volumes:
+  finetuning_data:

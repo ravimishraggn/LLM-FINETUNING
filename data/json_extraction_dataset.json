@@ -1,0 +1,17 @@
+[
+  {"input": "Extract name and age from: Alice Johnson is 34 years old. Return only JSON.", "output": "{\"name\": \"Alice Johnson\", \"age\": 34}"},
+  {"input": "Extract name and age from: Bob Smith, age 27. Return only JSON.", "output": "{\"name\": \"Bob Smith\", \"age\": 27}"},
+  {"input": "Extract name and age from: The candidate is Maria Garcia, she is 45. Return only JSON.", "output": "{\"name\": \"Maria Garcia\", \"age\": 45}"},
+  {"input": "Extract name and age from: Dr. James Lee (52) applied today. Return only JSON.", "output": "{\"name\": \"James Lee\", \"age\": 52}"},
+  {"input": "Extract name and age from: Sara Connor, 29 years old, engineer. Return only JSON.", "output": "{\"name\": \"Sara Connor\", \"age\": 29}"},
+  {"input": "Extract name and age from: Tom Hardy is thirty-one years old. Return only JSON.", "output": "{\"name\": \"Tom Hardy\", \"age\": 31}"},
+  {"input": "Extract name and age from: Ms. Chen Wei, born 1990, so currently 35. Return only JSON.", "output": "{\"name\": \"Chen Wei\", \"age\": 35}"},
+  {"input": "Extract name and age from: Patient: David Kim, Age: 61. Return only JSON.", "output": "{\"name\": \"David Kim\", \"age\": 61}"},
+  {"input": "Extract name and age from: My name is Priya Patel and I am 22. Return only JSON.", "output": "{\"name\": \"Priya Patel\", \"age\": 22}"},
+  {"input": "Extract name and age from: The user John Doe has been registered at age 40. Return only JSON.", "output": "{\"name\": \"John Doe\", \"age\": 40}"},
+  {"input": "Extract name and age from: Nurse Olivia Brown, 38 years. Return only JSON.", "output": "{\"name\": \"Olivia Brown\", \"age\": 38}"},
+  {"input": "Extract name and age from: Carlos Mendez is a 55-year-old professor. Return only JSON.", "output": "{\"name\": \"Carlos Mendez\", \"age\": 55}"},
+  {"input": "Extract name and age from: Emma Wilson (age 19) enrolled this year. Return only JSON.", "output": "{\"name\": \"Emma Wilson\", \"age\": 19}"},
+  {"input": "Extract name and age from: Name: Raj Sharma. DOB indicates he is 48. Return only JSON.", "output": "{\"name\": \"Raj Sharma\", \"age\": 48}"},
+  {"input": "Extract name and age from: Mei Lin, a 26-year-old software developer. Return only JSON.", "output": "{\"name\": \"Mei Lin\", \"age\": 26}"}
+]

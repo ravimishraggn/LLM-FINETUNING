@@ -1,0 +1,12 @@
+# Real training (GPU required)
+unsloth
+transformers>=4.38
+peft>=0.9
+trl>=0.8
+datasets>=2.18
+bitsandbytes>=0.43
+torch>=2.1
+accelerate>=0.27
+
+# For GGUF export → Ollama
+# llama-cpp-python  (optional, install separately)
